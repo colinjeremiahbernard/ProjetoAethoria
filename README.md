@@ -30,3 +30,6 @@ A era de Aethoria começou como uma solução para crises globais, mas gerou um 
 ### Prompts Reutilizáveis
 1. "Explique a diferença de governança entre Sentients e Innovators em New Terra."
 2. "Como a 'Resposta Coletiva' utilizou a precisão da IA para isolar Nexo?"
+
+#YouTube -> https://youtu.be/yNIyK0yY6YE
+
